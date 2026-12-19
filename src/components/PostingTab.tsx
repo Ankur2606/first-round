@@ -1,5 +1,6 @@
 import { useState } from 'react'
 import { api } from '../lib/api'
+import { local } from '../lib/local'
 import type { Posting, Role } from '../lib/types'
 import { CopyButton, Spinner } from './ui'
 
@@ -34,9 +35,9 @@ export default function PostingTab({ role, onSaved }: { role: Role; onSaved: (r:
     setBusy(true)
     setError('')
     try {
-      const { posting, role: savedRole } = await api.generatePosting(role.id)
+      const { posting } = await api.generatePosting(role)
       setPosting(posting)
-      onSaved(savedRole)
+      onSaved(local.saveRole({ ...role, posting }))
     } catch (err: any) {
       setError(err?.message || 'Could not write the job post')
     } finally {

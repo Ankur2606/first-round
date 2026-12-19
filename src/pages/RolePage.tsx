@@ -1,6 +1,6 @@
 import { useCallback, useEffect, useState } from 'react'
 import { Link, useParams, useSearchParams } from 'react-router-dom'
-import { api } from '../lib/api'
+import { local } from '../lib/local'
 import type { Candidate, Role } from '../lib/types'
 import RubricTab from '../components/RubricTab'
 import ScreeningTab from '../components/ScreeningTab'
@@ -28,9 +28,10 @@ export default function RolePage() {
 
   const load = useCallback(async () => {
     try {
-      const [{ role }, { candidates }] = await Promise.all([api.getRole(id), api.listCandidates(id)])
-      setRole(role)
-      setCandidates(candidates)
+      const found = local.getRole(id)
+      if (!found) { setError('Role not found on this device.'); return }
+      setRole(found)
+      setCandidates(local.listCandidates(id))
     } catch (err: any) {
       setError(err?.message || 'Could not load this role')
     } finally {

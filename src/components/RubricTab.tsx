@@ -1,5 +1,5 @@
 import { useState } from 'react'
-import { api } from '../lib/api'
+import { local } from '../lib/local'
 import type { Role } from '../lib/types'
 import { Bar, Spinner } from './ui'
 
@@ -22,7 +22,7 @@ export default function RubricTab({ role, onSaved }: { role: Role; onSaved: (r: 
         mustHaves: role.mustHaves.map(m => ({ ...m, weight: weights[m.id] })),
         rubricVersion: (role.rubricVersion || 1) + 1,
       }
-      const { role: savedRole } = await api.saveRole(next)
+      const savedRole = local.saveRole(next)
       onSaved(savedRole)
       setSaved(true)
       setTimeout(() => setSaved(false), 1800)

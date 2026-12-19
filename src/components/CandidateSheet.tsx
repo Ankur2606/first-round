@@ -1,5 +1,5 @@
 import { useEffect, useMemo, useState } from 'react'
-import { api } from '../lib/api'
+import { local } from '../lib/local'
 import type { Candidate, Role } from '../lib/types'
 import { CopyButton, Modal, ScoreRing, Spinner, StatusChip, VerdictPill } from './ui'
 
@@ -34,7 +34,7 @@ export default function CandidateSheet({
     setSaving(true)
     try {
       const next: Candidate = { ...candidate, override: { decision, reason: reason.trim(), at: new Date().toISOString() } }
-      const { candidate: saved } = await api.saveCandidate(next)
+      const saved = local.saveCandidate(next)
       onUpdated(saved)
     } finally {
       setSaving(false)

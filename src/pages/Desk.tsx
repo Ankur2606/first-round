@@ -1,6 +1,7 @@
 import { useEffect, useState } from 'react'
 import { useNavigate } from 'react-router-dom'
 import { api } from '../lib/api'
+import { local } from '../lib/local'
 import type { Role } from '../lib/types'
 import { Spinner } from '../components/ui'
 
@@ -40,23 +41,21 @@ export default function Desk() {
   const [phase, setPhase] = useState('')
 
   useEffect(() => {
-    api.listRoles()
-      .then(r => setRoles(r.roles || []))
-      .catch(() => setError('Could not reach the hiring desk. Refresh to try again.'))
-      .finally(() => setLoading(false))
+    setRoles(local.listRoles())
+    setLoading(false)
   }, [])
 
   async function openDemo() {
     setBusy(true); setError(''); setPhase('Opening the demo role')
     try {
-      const { roles } = await api.listRoles()
-      const demo = roles.find(r => (r as any).demo)
+      const roles = local.listRoles()
+      const demo = roles.find(r => r.demo)
       if (demo) { navigate(`/role/${demo.id}`); return }
       const jdText = await (await fetch('/demo/jd.txt')).text()
       setPhase('Reading the demo role')
       const { role } = await api.analyzeRole(jdText)
-      const saved = await api.saveRole({ ...role, demo: true } as any)
-      navigate(`/role/${saved.role.id}`)
+      const saved = local.saveRole({ ...role, demo: true })
+      navigate(`/role/${saved.id}`)
     } catch (err: any) {
       setError(err?.message || 'Could not open the demo role.')
     } finally {
@@ -69,8 +68,8 @@ export default function Desk() {
     setBusy(true); setError(''); setPhase('Reading the role and building a rubric')
     try {
       const { role } = await api.analyzeRole(text)
-      const saved = await api.saveRole(role)
-      navigate(`/role/${saved.role.id}`)
+      const saved = local.saveRole(role)
+      navigate(`/role/${saved.id}`)
     } catch (err: any) {
       setError(err?.message || 'Could not build the rubric. Try again.')
     } finally {

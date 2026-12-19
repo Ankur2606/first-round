@@ -1,5 +1,6 @@
 import { useMemo, useRef, useState } from 'react'
 import { api } from '../lib/api'
+import { local } from '../lib/local'
 import type { Candidate, Role } from '../lib/types'
 import { extractResumeText } from '../lib/parse'
 import { ScoreRing, Spinner, VerdictPill } from './ui'
@@ -55,7 +56,8 @@ export default function ScreeningTab({
         try {
           const text = await extractResumeText(item.file)
           update(item.key, { state: 'scoring' })
-          const { candidate } = await api.assess({ roleId: role.id, fileName: item.fileName, resumeText: text, blind })
+          const { candidate } = await api.assess({ role, fileName: item.fileName, resumeText: text, blind })
+          local.saveCandidate(candidate)
           setCandidates(prev => sortCandidates([...prev.filter(c => c.id !== candidate.id), candidate]))
           update(item.key, { state: 'done' })
         } catch (err: any) {
@@ -100,7 +102,7 @@ export default function ScreeningTab({
 
   async function clearAll() {
     if (!confirm('Remove every candidate from this role? The resumes themselves are not stored.')) return
-    await api.clearCandidates(role.id)
+    local.clearCandidates(role.id)
     setCandidates(() => [])
     setQueue([])
   }
