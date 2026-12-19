@@ -53,14 +53,14 @@ export function normalizeRole(data, jdText) {
 }
 
 export async function analyzeRole(jdText) {
-  const { data, meta } = await jsonCompletion({ system: ROLE_SYSTEM, user: roleUserPrompt(jdText), maxTokens: 1600, temperature: 0.25 })
+  const { data, meta } = await jsonCompletion({ system: ROLE_SYSTEM, user: roleUserPrompt(jdText), maxTokens: 2600, temperature: 0.25 })
   const role = normalizeRole(data, jdText)
   if (!role.mustHaves.length) throw new Error('The model did not return requirements. Try again.')
   return { role, meta }
 }
 
 export async function assessCandidate({ role, fileName, resumeText, blind }) {
-  const { data, meta } = await jsonCompletion({ system: ASSESS_SYSTEM, user: assessUserPrompt(role, resumeText, blind), maxTokens: 1800, temperature: 0.15 })
+  const { data, meta } = await jsonCompletion({ system: ASSESS_SYSTEM, user: assessUserPrompt(role, resumeText, blind), maxTokens: 3600, temperature: 0.15 })
   const scored = scoreAssessment(role, data, resumeText)
   return {
     id: 'c' + Date.now().toString(36) + Math.random().toString(36).slice(2, 7),
@@ -79,7 +79,7 @@ function list(value, max, len = 240) {
 }
 
 export async function generatePosting(role) {
-  const { data, meta } = await jsonCompletion({ system: POSTING_SYSTEM, user: postingUserPrompt(role), maxTokens: 1700, temperature: 0.5 })
+  const { data, meta } = await jsonCompletion({ system: POSTING_SYSTEM, user: postingUserPrompt(role), maxTokens: 2600, temperature: 0.5 })
   const channels = (Array.isArray(data.channels) ? data.channels : [])
     .map(c => {
       const known = byChannel.get(String(c && c.id || '').toLowerCase())
