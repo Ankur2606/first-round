@@ -60,7 +60,7 @@ export async function analyzeRole(jdText) {
 }
 
 export async function assessCandidate({ role, fileName, resumeText, blind }) {
-  const { data, meta } = await jsonCompletion({ system: ASSESS_SYSTEM, user: assessUserPrompt(role, resumeText, blind), maxTokens: 3600, temperature: 0.15 })
+  const { data, meta } = await jsonCompletion({ system: ASSESS_SYSTEM, user: assessUserPrompt(role, resumeText.slice(0, 9000), blind), maxTokens: 3000, temperature: 0.15 })
   const scored = scoreAssessment(role, data, resumeText)
   return {
     id: 'c' + Date.now().toString(36) + Math.random().toString(36).slice(2, 7),
@@ -68,7 +68,7 @@ export async function assessCandidate({ role, fileName, resumeText, blind }) {
     blind: Boolean(blind),
     createdAt: new Date().toISOString(),
     resumeChars: resumeText.length,
-    resumePreview: resumeText.slice(0, 1500),
+    resumePreview: resumeText.slice(0, 1200),
     meta,
     ...scored,
   }

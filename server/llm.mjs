@@ -135,8 +135,10 @@ export async function jsonCompletion({ system, user, maxTokens = 1600, temperatu
         attempts.push({ provider: step.provider, model: step.model, code: err.code || 'error', message: String(err.message || err).slice(0, 200) })
         if (err.code === 'no_key') break
         if (err.code === 'rate_limit') {
-          const wait = Math.min(8000, Math.max(1500, (err.retryAfter || 2) * 1000))
+          const hinted = /try again in ([0-9.]+)s/i.exec(String(err.message || ''))
+          const wait = Math.min(30000, Math.max(2000, hinted ? Number(hinted[1]) * 1000 + 800 : (err.retryAfter || 3) * 1000))
           if (attempt === 0) { await sleep(wait); continue }
+          await sleep(Math.min(15000, wait))
           break
         }
         if (err.code === 'model') break
