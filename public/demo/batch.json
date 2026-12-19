@@ -100,7 +100,123 @@
   "id": "demo-mortgage-marketing",
   "demo": true,
   "rubricVersion": 1,
-  "createdAt": "2026-12-20T00:30:00.000Z"
+  "createdAt": "2026-12-20T00:30:00.000Z",
+  "posting": {
+   "title": "Mortgage Marketing Specialist",
+   "hook": "Help Canadian mortgage brokers grow their online leads while staying inside the rules.",
+   "aboutRole": "SuperKreatives is looking for a digital marketer who knows how to run Meta and Google lead gen ads for mortgage brokers in Canada. In the first ninety days you will learn our compliance checklist, take ownership of three broker accounts, launch at least two Meta campaigns with real spend, write short form copy for Instagram, Facebook and LinkedIn, and set up basic email flows in a CRM. By the end of the first quarter you should be delivering daily lead numbers that meet each broker\u2019s target and reporting performance in a clear dashboard. After a year the specialist will be managing a portfolio of ten to fifteen broker accounts, optimizing spend across Meta and Google, producing a library of short form copy that converts, and training junior staff on mortgage advertising compliance. Success looks like consistent lead growth for each client, low cost per lead, zero compliance warnings, and",
+   "responsibilities": [
+    "Launch and optimise Meta and Google lead gen campaigns for multiple broker clients",
+    "Write short form copy for social posts, ads and email subject lines",
+    "Set up and maintain email and CRM workflows in HubSpot, Mailchimp or similar",
+    "Monitor Canadian mortgage advertising rules and ensure every asset complies",
+    "Report weekly performance metrics and recommend budget adjustments",
+    "Balance the needs of ten or more broker accounts at the same time"
+   ],
+   "mustHaves": [
+    "3 to 6 years digital marketing experience with at least one year in a regulated mortgage, finance, insurance or real estate environment",
+    "Hands on Meta ad management with real budget and measurable results",
+    "Short form copywriting in English for social platforms",
+    "Experience with a CRM and email marketing tool such as HubSpot, Mailchimp or Klaviyo",
+    "Managed multiple client accounts simultaneously, at least ten broker accounts",
+    "Knowledge of Canadian mortgage advertising compliance"
+   ],
+   "niceToHaves": [
+    "Experience with mortgage broker CRMs such as Velocify or MortgageSnap",
+    "Video editing for short reels on social media",
+    "HubSpot or Klaviyo certification"
+   ],
+   "compensation": "Pay depends on experience and we will discuss it during the interview process.",
+   "location": "Canada remote",
+   "howToApply": "Send your resume, a short cover note and two examples of short form copy you created for a mortgage or finance client to careers@superkreatives.com",
+   "screeningQuestions": [
+    "How many years have you managed Meta ad campaigns with real spend?",
+    "Describe a time you had to adjust a campaign to meet Canadian mortgage advertising rules.",
+    "How many broker or finance accounts have you handled at once?",
+    "Which CRM and email platform do you use most often and why?"
+   ],
+   "keywords": [
+    "mortgage marketing",
+    "digital advertising",
+    "Meta",
+    "Google",
+    "lead gen",
+    "Canadian compliance",
+    "CRM",
+    "email marketing",
+    "short form copy"
+   ],
+   "social": {
+    "linkedin": "https://linkedin.com/company/superkreatives",
+    "instagram": "https://instagram.com/superkreatives"
+   },
+   "channels": [
+    {
+     "id": "mpc",
+     "name": "Mortgage Professionals Canada careers board",
+     "audience": "Mortgage brokers, agents and industry marketers",
+     "cost": "Free for members, small fee otherwise",
+     "speed": "Weeks",
+     "why": "The most targeted board for mortgage industry marketers, high relevance despite small reach",
+     "firstMove": "Create a concise posting that highlights compliance experience and lead gen success"
+    },
+    {
+     "id": "jobbank",
+     "name": "Job Bank (Government of Canada)",
+     "audience": "Canada wide, free",
+     "cost": "Free",
+     "speed": "Days",
+     "why": "Free national board that reaches Canadian candidates who are already looking for remote roles",
+     "firstMove": "Upload the job with the full description and set remote work as the location"
+    },
+    {
+     "id": "linkedin",
+     "name": "LinkedIn Jobs",
+     "audience": "Professionals, marketers, senior individual contributors",
+     "cost": "Free post, paid boost from about 10 USD a day",
+     "speed": "Days",
+     "why": "Professional network where marketers and finance specialists search for new opportunities",
+     "firstMove": "Post the job and boost it modestly to reach people who are not actively job hunting"
+    },
+    {
+     "id": "indeed",
+     "name": "Indeed",
+     "audience": "Widest general candidate pool",
+     "cost": "Free organic post, sponsored from about 5 USD a day",
+     "speed": "Hours to days",
+     "why": "Largest general pool, fast application flow and good for screening volume",
+     "firstMove": "Publish the posting and enable the sponsored option to increase visibility"
+    },
+    {
+     "id": "facebook-groups",
+     "name": "Mortgage broker and loan officer groups on Facebook",
+     "audience": "Working brokers and loan officers, mostly Canada and the United States",
+     "cost": "Free",
+     "speed": "Days",
+     "why": "Active community of Canadian mortgage brokers and loan officers where the role will be seen by the right audience",
+     "firstMove": "Share the posting in relevant groups as a personal message, answer any questions promptly"
+    }
+   ],
+   "generatedAt": "2026-12-19T19:42:03.701Z",
+   "meta": {
+    "provider": "groq",
+    "model": "openai/gpt-oss-120b",
+    "latencyMs": 2926,
+    "attempts": 1,
+    "usage": {
+     "queue_time": 0.250432113,
+     "prompt_tokens": 1713,
+     "prompt_time": 0.055445484,
+     "completion_tokens": 1560,
+     "completion_time": 2.442100028,
+     "total_tokens": 3273,
+     "total_time": 2.497545512,
+     "completion_tokens_details": {
+      "reasoning_tokens": 749
+     }
+    }
+   }
+  }
  },
  "candidates": [
   {
