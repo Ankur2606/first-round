@@ -51,6 +51,14 @@ export default function Desk() {
       const roles = local.listRoles()
       const demo = roles.find(r => r.demo)
       if (demo) { navigate(`/role/${demo.id}`); return }
+      const res = await fetch('/demo/batch.json')
+      if (res.ok) {
+        const batch = await res.json()
+        local.saveRole(batch.role)
+        batch.candidates.forEach((c: any) => local.saveCandidate({ ...c, roleId: batch.role.id }))
+        navigate(`/role/${batch.role.id}`)
+        return
+      }
       const jdText = await (await fetch('/demo/jd.txt')).text()
       setPhase('Reading the demo role')
       const { role } = await api.analyzeRole(jdText)
