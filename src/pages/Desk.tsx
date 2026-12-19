@@ -102,6 +102,14 @@ export default function Desk() {
           <p className="text-[14px] text-muted mt-3 max-w-xl leading-relaxed">
             Paste a job description, drop in the resumes, and get a ranked shortlist where every score points at a line in the resume.
           </p>
+          {roles.length === 0 && (
+            <div className="flex flex-wrap items-center gap-3 mt-5">
+              <button className="btn btn-primary" onClick={openDemo} disabled={busy} type="button">
+                {busy ? <><Spinner /> Opening</> : 'Open the demo role'}
+              </button>
+              <span className="text-[12.5px] text-muted">Ten real resumes for a mortgage marketing role, already read.</span>
+            </div>
+          )}
         </div>
         {roles.length > 0 && (
           <div className="flex gap-6 sm:gap-8">

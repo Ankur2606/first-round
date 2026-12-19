@@ -1484,7 +1484,887 @@
     "total": 4,
     "unverifiedRequirements": 0
    }
+  },
+  {
+   "id": "cmxutlw1ntjftm",
+   "fileName": "ananya-iyer.pdf",
+   "blind": false,
+   "createdAt": "2026-12-19T19:39:02.651Z",
+   "resumeChars": 1180,
+   "resumePreview": "Ananya Iyer\nPerformance marketing specialist | Meta and Google for real estate clients\nBengaluru, India | ananya.iyer@example.com | +91 98450 55123\n\nPROFILE\nFour years in a performance agency running Meta and Google campaigns for real estate developers and one\nmortgage broker. I like the numbers and I write my own ad copy.\nEXPERIENCE\n\nSenior Performance Specialist\nTrellis Digital, Bengaluru | 2022 to present\n\n\u2022 Manage 15,000 dollars a month across nine real estate accounts, including one mortgage broker.\n\u2022 Cut cost per lead by 38 percent for a residential project by rebuilding the audience structure and creative testing.\n\u2022 Write ad copy and brief the design team for 20 new creatives a month.\n\u2022 Report in Google Looker Studio and join client calls every week.\nPerformance Marketing Associate\nBlue Kite Media, Bengaluru | 2020 to 2022\n\n\u2022 Ran Google Search and Meta campaigns for education and insurance clients.\n\u2022 Built landing pages in Unbounce and tracked conversions in GA4.\nSKILLS\nMeta Ads Manager, Google Ads, GA4, Looker Studio, Unbounce, Canva, HubSpot. Working knowledge of Indian real\nestate advertising rules.\nEDUCATION\nBCom, Christ University, Bengaluru, 2020\n\n\f",
+   "meta": {
+    "provider": "groq",
+    "model": "openai/gpt-oss-120b",
+    "latencyMs": 4014,
+    "attempts": 1,
+    "usage": {
+     "queue_time": 0.076379429,
+     "prompt_tokens": 1425,
+     "prompt_time": 0.010753543,
+     "completion_tokens": 2701,
+     "completion_time": 3.86881452,
+     "total_tokens": 4126,
+     "total_time": 3.879568063,
+     "prompt_tokens_details": {
+      "cached_tokens": 1024
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 1782
+     }
+    }
+   },
+   "identity": {
+    "name": "Ananya Iyer",
+    "email": "ananya.iyer@example.com",
+    "phone": "+91 98450 55123",
+    "location": "Bengaluru, India",
+    "links": []
+   },
+   "profile": {
+    "currentTitle": "Senior Performance Specialist",
+    "currentCompany": "Trellis Digital",
+    "yearsExperience": 4,
+    "education": [
+     "BCom, Christ University, Bengaluru, 2020"
+    ],
+    "topSkills": [
+     "Meta Ads Manager",
+     "Google Ads",
+     "GA4",
+     "Looker Studio",
+     "Unbounce",
+     "Canva",
+     "HubSpot"
+    ]
+   },
+   "requirements": [
+    {
+     "requirementId": "r1",
+     "label": "3-6 years digital marketing experience with 1+ year in regulated industry",
+     "weight": 20,
+     "status": "strong",
+     "points": 100,
+     "note": "Meets years and regulated industry experience.",
+     "evidence": [
+      {
+       "quote": "Four years in a performance agency running Meta and Google campaigns for real estate developers and one mortgage broker.",
+       "verified": true
+      }
+     ],
+     "unverified": false,
+     "evidenced": true
+    },
+    {
+     "requirementId": "r2",
+     "label": "Hands\u2011on Meta ad management with real budget",
+     "weight": 20,
+     "status": "strong",
+     "points": 100,
+     "note": "Shows real budget Meta ad management.",
+     "evidence": [
+      {
+       "quote": "Manage 15,000 dollars a month across nine real estate accounts, including one mortgage broker.",
+       "verified": true
+      }
+     ],
+     "unverified": false,
+     "evidenced": true
+    },
+    {
+     "requirementId": "r3",
+     "label": "Short\u2011form copywriting in English for social platforms",
+     "weight": 15,
+     "status": "partial",
+     "points": 45,
+     "note": "Copywriting mentioned but not explicitly short\u2011form social copy.",
+     "evidence": [
+      {
+       "quote": "I write my own ad copy.",
+       "verified": true
+      }
+     ],
+     "unverified": false,
+     "evidenced": true
+    },
+    {
+     "requirementId": "r4",
+     "label": "Experience with CRM and email marketing tools",
+     "weight": 15,
+     "status": "partial",
+     "points": 45,
+     "note": "CRM/email tool listed but no usage details.",
+     "evidence": [
+      {
+       "quote": "HubSpot",
+       "verified": false
+      }
+     ],
+     "unverified": true,
+     "evidenced": false
+    },
+    {
+     "requirementId": "r5",
+     "label": "Managed multiple client accounts simultaneously",
+     "weight": 15,
+     "status": "not_evidenced",
+     "points": 30,
+     "note": "Manages nine accounts, below the 10\u201115 broker account threshold.",
+     "evidence": [
+      {
+       "quote": "Manage 15,000 dollars a month across nine real estate accounts, including one mortgage broker.",
+       "verified": true
+      }
+     ],
+     "unverified": false,
+     "evidenced": false
+    },
+    {
+     "requirementId": "r6",
+     "label": "Knowledge of Canadian mortgage advertising compliance",
+     "weight": 15,
+     "status": "not_evidenced",
+     "points": 30,
+     "note": "Knowledge pertains to Indian, not Canadian mortgage advertising compliance.",
+     "evidence": [
+      {
+       "quote": "Working knowledge of Indian real estate advertising rules.",
+       "verified": true
+      }
+     ],
+     "unverified": false,
+     "evidenced": false
+    }
+   ],
+   "niceHaves": [
+    {
+     "requirementId": "n1",
+     "label": "Experience with mortgage broker CRMs",
+     "weight": 5,
+     "status": "not_evidenced",
+     "points": 30,
+     "note": "No mortgage\u2011broker specific CRM mentioned.",
+     "evidence": []
+    },
+    {
+     "requirementId": "n2",
+     "label": "Video editing for Reels",
+     "weight": 5,
+     "status": "not_evidenced",
+     "points": 30,
+     "note": "No video editing or Reel creation cited.",
+     "evidence": []
+    },
+    {
+     "requirementId": "n3",
+     "label": "HubSpot or Klaviyo certification",
+     "weight": 5,
+     "status": "not_evidenced",
+     "points": 30,
+     "note": "HubSpot listed as skill, not as a certification.",
+     "evidence": []
+    }
+   ],
+   "fitScore": 58,
+   "confidence": 55,
+   "verdict": "maybe",
+   "headline": "Strong candidate with four years performance marketing and mortgage broker experience managing real Meta ad spend.",
+   "summary": "Ananya brings four years of digital performance marketing, including work for a mortgage broker, and has managed a $15k monthly Meta budget. She shows strong copywriting and optimization results but lacks evidence of Canadian mortgage advertising compliance, handling a portfolio of 10+ broker accounts, and specific CRM/email marketing responsibilities or certifications. Her location in India raises a work\u2011authorization consideration for a Canada\u2011based role.",
+   "strengths": [
+    {
+     "point": "Four years of performance marketing experience with mortgage broker exposure",
+     "evidence": "Four years in a performance agency running Meta and Google campaigns for real estate developers and one mortgage broker."
+    },
+    {
+     "point": "Managed $15,000 monthly ad spend across multiple accounts",
+     "evidence": "Manage 15,000 dollars a month across nine real estate accounts, including one mortgage broker."
+    },
+    {
+     "point": "Delivered measurable performance improvements",
+     "evidence": "Cut cost per lead by 38 percent for a residential project by rebuilding the audience structure and creative testing."
+    }
+   ],
+   "gaps": [
+    {
+     "point": "No evidence of Canadian mortgage advertising compliance knowledge",
+     "severity": "high"
+    },
+    {
+     "point": "Does not show managing 10+ broker accounts simultaneously",
+     "severity": "medium"
+    },
+    {
+     "point": "Short\u2011form social copy examples not provided",
+     "severity": "low"
+    },
+    {
+     "point": "CRM/email marketing usage not described beyond tool name",
+     "severity": "low"
+    },
+    {
+     "point": "No HubSpot or Klaviyo certification listed",
+     "severity": "low"
+    }
+   ],
+   "risks": [
+    {
+     "label": "Work authorization",
+     "detail": "Candidate is based in India and may need a visa or work permit to work remotely for a Canadian employer."
+    }
+   ],
+   "disqualifierHits": [],
+   "interviewQuestions": [
+    {
+     "question": "Can you describe any experience you have with Canadian mortgage advertising regulations or how you would ensure compliance in that market?",
+     "why": "Addresses the critical missing compliance knowledge for this role."
+    },
+    {
+     "question": "Have you ever managed a portfolio of ten or more mortgage broker accounts at once, and how did you prioritize their campaigns?",
+     "why": "Probes the gap in required multi\u2011client account management volume."
+    }
+   ],
+   "nextStep": "Proceed to first round interview",
+   "evidence": {
+    "verified": 5,
+    "total": 6,
+    "unverifiedRequirements": 1
+   }
+  },
+  {
+   "id": "cmxutm61j5d2ol",
+   "fileName": "sofia-martins.pdf",
+   "blind": false,
+   "createdAt": "2026-12-19T19:39:15.607Z",
+   "resumeChars": 892,
+   "resumePreview": "Sofia Martins\nSocial media coordinator for a mortgage broker\nCalgary, AB | sofia.martins@example.com | (403) 555 0166\n\nPROFILE\nThree years running the social media for a single high producing mortgage broker. I do the filming, the editing and the\nposting, and I answer the DMs.\nEXPERIENCE\n\nSocial Media Coordinator\nRidgeline Mortgage, Calgary | 2023 to present\n\n\u2022 Plan and publish 20 posts a month on Instagram, Facebook and LinkedIn for one broker.\n\u2022 Film and edit Reels on iPhone and CapCut, about eight a month.\n\u2022 Answer direct messages and pass leads to the broker.\n\u2022 Run occasional boosted posts with 300 to 500 dollars of spend.\nMarketing Intern\nCalgary Chamber of Commerce | 2022 to 2023\n\n\u2022 Wrote newsletters and helped with event promotion.\nSKILLS\nCanva, CapCut, Meta Business Suite, Later, Mailchimp. Comfortable on camera.\nEDUCATION\nBA Communications, University of Calgary, 2022\n\n\f",
+   "meta": {
+    "provider": "groq",
+    "model": "openai/gpt-oss-120b",
+    "latencyMs": 12720,
+    "attempts": 2,
+    "usage": {
+     "queue_time": 0.076427381,
+     "prompt_tokens": 1376,
+     "prompt_time": 0.009036459,
+     "completion_tokens": 2093,
+     "completion_time": 2.886343961,
+     "total_tokens": 3469,
+     "total_time": 2.89538042,
+     "prompt_tokens_details": {
+      "cached_tokens": 1024
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 1265
+     }
+    }
+   },
+   "identity": {
+    "name": "Sofia Martins",
+    "email": "sofia.martins@example.com",
+    "phone": "(403) 555 0166",
+    "location": "Calgary, AB",
+    "links": []
+   },
+   "profile": {
+    "currentTitle": "Social Media Coordinator",
+    "currentCompany": "Ridgeline Mortgage",
+    "yearsExperience": 3,
+    "education": [
+     "BA Communications, University of Calgary, 2022"
+    ],
+    "topSkills": [
+     "Canva",
+     "CapCut",
+     "Meta Business Suite",
+     "Later",
+     "Mailchimp"
+    ]
+   },
+   "requirements": [
+    {
+     "requirementId": "r1",
+     "label": "3-6 years digital marketing experience with 1+ year in regulated industry",
+     "weight": 20,
+     "status": "strong",
+     "points": 100,
+     "note": "Three years in mortgage social media satisfies the 3\u20116 year digital marketing and regulated\u2011industry requirement.",
+     "evidence": [
+      {
+       "quote": "Three years running the social media for a single high producing mortgage broker.",
+       "verified": true
+      }
+     ],
+     "unverified": false,
+     "evidenced": true
+    },
+    {
+     "requirementId": "r2",
+     "label": "Hands\u2011on Meta ad management with real budget",
+     "weight": 20,
+     "status": "strong",
+     "points": 100,
+     "note": "Shows hands\u2011on Meta ad management with real budget.",
+     "evidence": [
+      {
+       "quote": "Run occasional boosted posts with 300 to 500 dollars of spend.",
+       "verified": true
+      }
+     ],
+     "unverified": false,
+     "evidenced": true
+    },
+    {
+     "requirementId": "r3",
+     "label": "Short\u2011form copywriting in English for social platforms",
+     "weight": 15,
+     "status": "partial",
+     "points": 45,
+     "note": "Evidence of social copy creation but no proof of short\u2011form 150\u2011character copy.",
+     "evidence": [
+      {
+       "quote": "Plan and publish 20 posts a month on Instagram, Facebook and LinkedIn.",
+       "verified": true
+      }
+     ],
+     "unverified": false,
+     "evidenced": true
+    },
+    {
+     "requirementId": "r4",
+     "label": "Experience with CRM and email marketing tools",
+     "weight": 15,
+     "status": "not_evidenced",
+     "points": 30,
+     "note": "Mailchimp listed, but no CRM usage documented.",
+     "evidence": [],
+     "unverified": false,
+     "evidenced": false
+    },
+    {
+     "requirementId": "r5",
+     "label": "Managed multiple client accounts simultaneously",
+     "weight": 15,
+     "status": "not_evidenced",
+     "points": 30,
+     "note": "Only one broker account mentioned; no evidence of managing 10+ accounts.",
+     "evidence": [],
+     "unverified": false,
+     "evidenced": false
+    },
+    {
+     "requirementId": "r6",
+     "label": "Knowledge of Canadian mortgage advertising compliance",
+     "weight": 15,
+     "status": "not_evidenced",
+     "points": 30,
+     "note": "No mention of Canadian mortgage advertising compliance.",
+     "evidence": [],
+     "unverified": false,
+     "evidenced": false
+    }
+   ],
+   "niceHaves": [
+    {
+     "requirementId": "n1",
+     "label": "Experience with mortgage broker CRMs",
+     "weight": 5,
+     "status": "not_evidenced",
+     "points": 30,
+     "note": "No mortgage\u2011specific CRM named.",
+     "evidence": []
+    },
+    {
+     "requirementId": "n2",
+     "label": "Video editing for Reels",
+     "weight": 5,
+     "status": "meets",
+     "points": 78,
+     "note": "Demonstrates video editing for Reels.",
+     "evidence": [
+      {
+       "quote": "Film and edit Reels on iPhone and CapCut, about eight a month.",
+       "verified": true
+      }
+     ]
+    },
+    {
+     "requirementId": "n3",
+     "label": "HubSpot or Klaviyo certification",
+     "weight": 5,
+     "status": "not_evidenced",
+     "points": 30,
+     "note": "No HubSpot or Klaviyo certification cited.",
+     "evidence": []
+    }
+   ],
+   "fitScore": 58,
+   "confidence": 55,
+   "verdict": "maybe",
+   "headline": "Three years mortgage social media experience, real Meta ad spend and reel production make her a first\u2011call candidate.",
+   "summary": "Sofia has three years of focused social media work for a mortgage broker, hands\u2011on Meta ad budgeting, and consistent Reel creation. She lacks proven multi\u2011client account management, CRM experience, and explicit compliance knowledge, which are key gaps for the role.",
+   "strengths": [
+    {
+     "point": "Three years of mortgage\u2011focused social media work",
+     "evidence": "Three years running the social media for a single high producing mortgage broker."
+    },
+    {
+     "point": "Hands\u2011on Meta ad spend of $300\u2011$500 per boost",
+     "evidence": "Run occasional boosted posts with 300 to 500 dollars of spend."
+    },
+    {
+     "point": "Regular production of Instagram/Facebook/LinkedIn posts and Reels",
+     "evidence": "Plan and publish 20 posts a month on Instagram, Facebook and LinkedIn"
+    },
+    {
+     "point": "Proficiency with Meta Business Suite and Mailchimp",
+     "evidence": "Meta Business Suite, Mailchimp"
+    }
+   ],
+   "gaps": [
+    {
+     "point": "No evidence of managing multiple broker accounts (10+ required)",
+     "severity": "high"
+    },
+    {
+     "point": "No documented CRM usage beyond email tool",
+     "severity": "medium"
+    },
+    {
+     "point": "No stated knowledge of Canadian mortgage advertising compliance",
+     "severity": "high"
+    }
+   ],
+   "risks": [
+    {
+     "label": "Potential overstatement of experience breadth",
+     "detail": "Resume claims three years experience but only one broker account is described."
+    }
+   ],
+   "disqualifierHits": [],
+   "interviewQuestions": [
+    {
+     "question": "Can you describe how you would scale your workflow to manage 10\u201115 mortgage broker accounts while maintaining compliance with Canadian advertising rules?",
+     "why": "Addresses the biggest gap: lack of evidence for managing multiple accounts and compliance knowledge."
+    }
+   ],
+   "nextStep": "First round interview",
+   "evidence": {
+    "verified": 3,
+    "total": 3,
+    "unverifiedRequirements": 0
+   }
+  },
+  {
+   "id": "cmxutmhfmhnzwo",
+   "fileName": "rahul-verma.pdf",
+   "blind": false,
+   "createdAt": "2026-12-19T19:39:30.370Z",
+   "resumeChars": 1045,
+   "resumePreview": "Rahul Verma\nBrand marketing manager | banking\nToronto, ON | rahul.verma@example.com | (416) 555 0155\n\nPROFILE\nNine years in brand marketing at a Canadian bank, running large campaigns with agencies. I am looking to move into\na smaller team where I can own the whole funnel.\nEXPERIENCE\n\nBrand Marketing Manager\nContinental Bank of Canada, Toronto | 2019 to present\n\n\u2022 Led three national brand campaigns with budgets above 1.2 million dollars, working with external agencies on TV,\nout of home and print.\n\n\u2022 Managed the media agency relationship and the annual planning cycle.\n\u2022 Ran brand tracking studies twice a year.\n\u2022 Worked with legal on disclosure language for every campaign.\nMarketing Coordinator\nContinental Bank of Canada | 2015 to 2019\n\n\u2022 Coordinated campaign delivery and managed the marketing budget tracker.\nSKILLS\nCampaign planning, agency management, brand tracking, budget management, PowerPoint. Working knowledge of\nGoogle Analytics.\nEDUCATION\nMBA, Rotman School of Management, 2015\nBA Economics, University of Waterloo, 2012\n\n\f",
+   "meta": {
+    "provider": "groq",
+    "model": "openai/gpt-oss-120b",
+    "latencyMs": 14462,
+    "attempts": 2,
+    "usage": {
+     "queue_time": 0.076429358,
+     "prompt_tokens": 1389,
+     "prompt_time": 0.009444365,
+     "completion_tokens": 2018,
+     "completion_time": 2.862144481,
+     "total_tokens": 3407,
+     "total_time": 2.871588846,
+     "prompt_tokens_details": {
+      "cached_tokens": 1024
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 1278
+     }
+    }
+   },
+   "identity": {
+    "name": "Rahul Verma",
+    "email": "rahul.verma@example.com",
+    "phone": "(416) 555 0155",
+    "location": "Toronto, ON",
+    "links": []
+   },
+   "profile": {
+    "currentTitle": "Brand Marketing Manager",
+    "currentCompany": "Continental Bank of Canada",
+    "yearsExperience": 9,
+    "education": [
+     "MBA, Rotman School of Management, 2015",
+     "BA Economics, University of Waterloo, 2012"
+    ],
+    "topSkills": [
+     "Campaign planning",
+     "agency management",
+     "brand tracking",
+     "budget management",
+     "PowerPoint",
+     "Google Analytics"
+    ]
+   },
+   "requirements": [
+    {
+     "requirementId": "r1",
+     "label": "3-6 years digital marketing experience with 1+ year in regulated industry",
+     "weight": 20,
+     "status": "not_evidenced",
+     "points": 30,
+     "note": "No explicit digital marketing experience mentioned.",
+     "evidence": [
+      {
+       "quote": "Nine years in brand marketing at a Canadian bank",
+       "verified": true
+      }
+     ],
+     "unverified": false,
+     "evidenced": false
+    },
+    {
+     "requirementId": "r2",
+     "label": "Hands\u2011on Meta ad management with real budget",
+     "weight": 20,
+     "status": "not_evidenced",
+     "points": 30,
+     "note": "No Meta ad management or budget details provided.",
+     "evidence": [],
+     "unverified": false,
+     "evidenced": false
+    },
+    {
+     "requirementId": "r3",
+     "label": "Short\u2011form copywriting in English for social platforms",
+     "weight": 15,
+     "status": "not_evidenced",
+     "points": 30,
+     "note": "No short\u2011form social copy examples cited.",
+     "evidence": [],
+     "unverified": false,
+     "evidenced": false
+    },
+    {
+     "requirementId": "r4",
+     "label": "Experience with CRM and email marketing tools",
+     "weight": 15,
+     "status": "not_evidenced",
+     "points": 30,
+     "note": "No CRM or email platform listed.",
+     "evidence": [],
+     "unverified": false,
+     "evidenced": false
+    },
+    {
+     "requirementId": "r5",
+     "label": "Managed multiple client accounts simultaneously",
+     "weight": 15,
+     "status": "not_evidenced",
+     "points": 30,
+     "note": "No mention of managing multiple broker accounts.",
+     "evidence": [],
+     "unverified": false,
+     "evidenced": false
+    },
+    {
+     "requirementId": "r6",
+     "label": "Knowledge of Canadian mortgage advertising compliance",
+     "weight": 15,
+     "status": "partial",
+     "points": 45,
+     "note": "Shows compliance work but not specific to Canadian mortgage advertising rules.",
+     "evidence": [
+      {
+       "quote": "Worked with legal on disclosure language for every campaign",
+       "verified": true
+      }
+     ],
+     "unverified": false,
+     "evidenced": true
+    }
+   ],
+   "niceHaves": [
+    {
+     "requirementId": "n1",
+     "label": "Experience with mortgage broker CRMs",
+     "weight": 5,
+     "status": "not_evidenced",
+     "points": 30,
+     "note": "No mortgage broker CRM experience noted.",
+     "evidence": []
+    },
+    {
+     "requirementId": "n2",
+     "label": "Video editing for Reels",
+     "weight": 5,
+     "status": "not_evidenced",
+     "points": 30,
+     "note": "No video editing or Reel creation mentioned.",
+     "evidence": []
+    },
+    {
+     "requirementId": "n3",
+     "label": "HubSpot or Klaviyo certification",
+     "weight": 5,
+     "status": "not_evidenced",
+     "points": 30,
+     "note": "No HubSpot or Klaviyo certification listed.",
+     "evidence": []
+    }
+   ],
+   "fitScore": 32,
+   "confidence": 15,
+   "verdict": "no",
+   "headline": "Not a fit for this role due to no demonstrated digital ad or short\u2011form copy experience.",
+   "summary": "The candidate has strong brand marketing experience in a regulated banking environment, but the resume provides no proof of hands\u2011on Meta ad management, short\u2011form social copy, CRM/email tools, or handling multiple broker accounts, all core to the Mortgage Marketing Specialist role.",
+   "strengths": [
+    {
+     "point": "Extensive brand marketing experience at a major Canadian bank",
+     "evidence": "Nine years in brand marketing at a Canadian bank"
+    },
+    {
+     "point": "Managed large multi\u2011million dollar campaigns",
+     "evidence": "Led three national brand campaigns with budgets above 1.2 million dollars"
+    }
+   ],
+   "gaps": [
+    {
+     "point": "No evidence of Meta or Google paid\u2011social ad management",
+     "severity": "high"
+    },
+    {
+     "point": "No evidence of short\u2011form copywriting for social platforms",
+     "severity": "medium"
+    }
+   ],
+   "risks": [
+    {
+     "label": "Skill mismatch",
+     "detail": "Background is brand/agency focused rather than digital lead\u2011gen, which may limit ability to run performance campaigns for mortgage brokers."
+    }
+   ],
+   "disqualifierHits": [],
+   "interviewQuestions": [
+    {
+     "question": "Can you describe any experience you have managing paid social campaigns on Meta platforms, including budgets and performance results?",
+     "why": "To verify the missing evidence of hands\u2011on Meta ad management, a key must\u2011have requirement."
+    },
+    {
+     "question": "Do you have examples of short\u2011form (under 150 characters) copy you created for Instagram, Facebook or LinkedIn?",
+     "why": "To assess the claimed ability to write concise social copy, which is not shown on the resume."
+    }
+   ],
+   "nextStep": "Reject",
+   "evidence": {
+    "verified": 2,
+    "total": 2,
+    "unverifiedRequirements": 0
+   }
+  },
+  {
+   "id": "cmxutmtarhx3r4",
+   "fileName": "tyler-brooks.pdf",
+   "blind": false,
+   "createdAt": "2026-12-19T19:39:45.747Z",
+   "resumeChars": 883,
+   "resumePreview": "Tyler Brooks\nMortgage loan officer moving into marketing\nOttawa, ON | tyler.brooks@example.com | (613) 555 0129\n\nPROFILE\nFive years as a mortgage loan officer. I built my own book of business with social media and I want to do that work full\ntime for a team instead of for myself.\nEXPERIENCE\n\nMortgage Loan Officer\nCapital Home Lending, Ottawa | 2020 to present\n\n\u2022 Originated 28 million dollars in residential mortgages over five years.\n\u2022 Built a personal Instagram following of 6,000 local buyers and posted three times a week.\n\u2022 Ran my own referral campaign with local realtors.\nSales Associate\nOttawa Auto Group | 2018 to 2020\n\n\u2022 Sold vehicles and managed the dealership social media account.\nSKILLS\nMortgage origination, referral building, Instagram, Canva. No experience with paid advertising platforms or analytics\ntools.\nEDUCATION\nDiploma, Business, Algonquin College, 2018\n\n\f",
+   "meta": {
+    "provider": "groq",
+    "model": "openai/gpt-oss-120b",
+    "latencyMs": 13601,
+    "attempts": 2,
+    "usage": {
+     "queue_time": 0.221462623,
+     "prompt_tokens": 1364,
+     "prompt_time": 0.031550115,
+     "completion_tokens": 1619,
+     "completion_time": 2.1136262,
+     "total_tokens": 2983,
+     "total_time": 2.145176315,
+     "completion_tokens_details": {
+      "reasoning_tokens": 819
+     }
+    }
+   },
+   "identity": {
+    "name": "Tyler Brooks",
+    "email": "tyler.brooks@example.com",
+    "phone": "(613) 555 0129",
+    "location": "Ottawa, ON",
+    "links": []
+   },
+   "profile": {
+    "currentTitle": "Mortgage Loan Officer",
+    "currentCompany": "Capital Home Lending",
+    "yearsExperience": 5,
+    "education": [
+     "Diploma, Business, Algonquin College, 2018"
+    ],
+    "topSkills": [
+     "Mortgage origination",
+     "referral building",
+     "Instagram",
+     "Canva"
+    ]
+   },
+   "requirements": [
+    {
+     "requirementId": "r1",
+     "label": "3-6 years digital marketing experience with 1+ year in regulated industry",
+     "weight": 20,
+     "status": "not_evidenced",
+     "points": 30,
+     "note": "Resume does not list digital marketing experience or regulated\u2011industry marketing work.",
+     "evidence": [],
+     "unverified": false,
+     "evidenced": false
+    },
+    {
+     "requirementId": "r2",
+     "label": "Hands\u2011on Meta ad management with real budget",
+     "weight": 20,
+     "status": "not_evidenced",
+     "points": 30,
+     "note": "No mention of Meta ad campaigns, budgets or performance metrics.",
+     "evidence": [],
+     "unverified": false,
+     "evidenced": false
+    },
+    {
+     "requirementId": "r3",
+     "label": "Short\u2011form copywriting in English for social platforms",
+     "weight": 15,
+     "status": "not_evidenced",
+     "points": 30,
+     "note": "Resume does not provide examples of short\u2011form social copy.",
+     "evidence": [],
+     "unverified": false,
+     "evidenced": false
+    },
+    {
+     "requirementId": "r4",
+     "label": "Experience with CRM and email marketing tools",
+     "weight": 15,
+     "status": "not_evidenced",
+     "points": 30,
+     "note": "No CRM or email marketing tools are referenced.",
+     "evidence": [],
+     "unverified": false,
+     "evidenced": false
+    },
+    {
+     "requirementId": "r5",
+     "label": "Managed multiple client accounts simultaneously",
+     "weight": 15,
+     "status": "not_evidenced",
+     "points": 30,
+     "note": "No evidence of managing a portfolio of 10+ broker accounts.",
+     "evidence": [],
+     "unverified": false,
+     "evidenced": false
+    },
+    {
+     "requirementId": "r6",
+     "label": "Knowledge of Canadian mortgage advertising compliance",
+     "weight": 15,
+     "status": "not_evidenced",
+     "points": 30,
+     "note": "Resume does not cite knowledge of Canadian mortgage advertising compliance.",
+     "evidence": [],
+     "unverified": false,
+     "evidenced": false
+    }
+   ],
+   "niceHaves": [
+    {
+     "requirementId": "n1",
+     "label": "Experience with mortgage broker CRMs",
+     "weight": 5,
+     "status": "not_evidenced",
+     "points": 30,
+     "note": "No mention of mortgage broker specific CRMs.",
+     "evidence": []
+    },
+    {
+     "requirementId": "n2",
+     "label": "Video editing for Reels",
+     "weight": 5,
+     "status": "not_evidenced",
+     "points": 30,
+     "note": "No video editing or Reel creation described.",
+     "evidence": []
+    },
+    {
+     "requirementId": "n3",
+     "label": "HubSpot or Klaviyo certification",
+     "weight": 5,
+     "status": "not_evidenced",
+     "points": 30,
+     "note": "No HubSpot or Klaviyo certification listed.",
+     "evidence": []
+    }
+   ],
+   "fitScore": 30,
+   "confidence": 5,
+   "verdict": "no",
+   "headline": "Candidate lacks demonstrated digital marketing experience and required ad management skills for mortgage marketing role.",
+   "summary": "Tyler Brooks has five years of mortgage loan officer experience and personal Instagram activity, but the resume provides no evidence of the digital marketing, paid social, copywriting, CRM, multi\u2011client, or compliance experience required for this role.",
+   "strengths": [
+    {
+     "point": "Built a personal Instagram following of 6,000 local buyers and posted three times a week",
+     "evidence": "Built a personal Instagram following of 6,000 local buyers and posted three times a week."
+    },
+    {
+     "point": "Originated 28 million dollars in residential mortgages over five years",
+     "evidence": "Originated 28 million dollars in residential mortgages over five years."
+    }
+   ],
+   "gaps": [
+    {
+     "point": "Lacks documented digital marketing experience (3\u20116 years)",
+     "severity": "high"
+    },
+    {
+     "point": "No hands\u2011on Meta ad management with real budget",
+     "severity": "high"
+    },
+    {
+     "point": "No short\u2011form copywriting examples for social platforms",
+     "severity": "medium"
+    },
+    {
+     "point": "No experience with CRM or email marketing tools",
+     "severity": "medium"
+    },
+    {
+     "point": "No evidence of managing multiple broker accounts simultaneously",
+     "severity": "medium"
+    }
+   ],
+   "risks": [
+    {
+     "label": "Career transition risk",
+     "detail": "Moving from loan officer role to digital marketing may require steep upskilling in paid media and compliance."
+    }
+   ],
+   "disqualifierHits": [],
+   "interviewQuestions": [
+    {
+     "question": "Can you describe any hands\u2011on experience you have managing paid Meta or Google advertising campaigns, including budgets and results?",
+     "why": "The biggest gap is the lack of documented paid\u2011social ad management, a core requirement for the position."
+    },
+    {
+     "question": "What CRM or email marketing platforms have you used in a professional capacity, and how did you integrate them into campaign workflows?",
+     "why": "The role requires daily use of CRM/email tools, which the resume does not address."
+    }
+   ],
+   "nextStep": "Do not advance to first call",
+   "evidence": {
+    "verified": 0,
+    "total": 0,
+    "unverifiedRequirements": 0
+   }
   }
  ],
- "generatedAt": "2026-12-19T19:38:49Z"
+ "generatedAt": "2026-12-19T19:39:45Z"
 }
