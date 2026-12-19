@@ -4,9 +4,9 @@ const GEMINI_BASE = 'https://generativelanguage.googleapis.com/v1beta/models'
 const GROQ_MODELS = [...new Set([
   process.env.GROQ_MODEL,
   'openai/gpt-oss-120b',
+  'openai/gpt-oss-20b',
+  'llama-3.1-8b-instant',
   'llama-3.3-70b-versatile',
-  'moonshotai/kimi-k2-instruct',
-  'qwen/qwen3-32b',
 ].filter(Boolean))]
 
 const GEMINI_MODELS = [...new Set([
@@ -101,7 +101,7 @@ export function providerStatus() {
   }
 }
 
-export async function jsonCompletion({ system, user, maxTokens = 1600, temperature = 0.2 }) {
+export async function jsonCompletion({ system, user, maxTokens = 1600, temperature = 0.2, failFirst = false }) {
   const started = Date.now()
   const attempts = []
   const plan = []
@@ -112,7 +112,13 @@ export async function jsonCompletion({ system, user, maxTokens = 1600, temperatu
   }
 
   let lastErr = null
+  let forced = !failFirst
   for (const step of plan) {
+    if (!forced) {
+      forced = true
+      attempts.push({ provider: step.provider, model: step.model, code: 'forced', message: 'Skipped on purpose to test the fallback chain' })
+      continue
+    }
     for (let attempt = 0; attempt < 2; attempt++) {
       try {
         const out = step.provider === 'groq'
